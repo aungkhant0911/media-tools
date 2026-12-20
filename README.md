@@ -2,6 +2,16 @@
 
 Media Tools is a small Windows desktop app for quick image and video work. It has two tabs — one for resizing and cropping images, and one for trimming video clips — with drag-and-drop support and a live preview for both.
 
+## Screenshots
+
+**Image tab** — resize with a slider, lock to a target resolution, and lasso crop.
+
+![Media Tools Image tab](screenshots/image-tab.png)
+
+**Video tab** — play, seek, set the trim points, and export the clip.
+
+![Media Tools Video tab](screenshots/video-tab.png)
+
 ## Features
 
 ### Image
